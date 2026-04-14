@@ -1,0 +1,18 @@
+[
+  {"code":"USD","symbol":"$"},
+  {"code":"EUR","symbol":"€"},
+  {"code":"GBP","symbol":"£"},
+  {"code":"NGN","symbol":"₦"},
+  {"code":"GHS","symbol":"₵"},
+  {"code":"ZAR","symbol":"R"},
+  {"code":"KES","symbol":"KSh"},
+  {"code":"UGX","symbol":"USh"},
+  {"code":"INR","symbol":"₹"},
+  {"code":"JPY","symbol":"¥"},
+  {"code":"CNY","symbol":"¥"},
+  {"code":"CAD","symbol":"C$"},
+  {"code":"AUD","symbol":"A$"},
+  {"code":"CHF","symbol":"CHF"},
+  {"code":"AED","symbol":"د.إ"},
+  {"code":"SAR","symbol":"﷼"}
+]
